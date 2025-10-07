@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .title {
   text-align: center;
   color: #212ea0;
@@ -12,4 +13,20 @@
   color: #000F38;
   margin-top: 5PX;
   text-transform: none;
+=======
+.title {
+  text-align: center;
+  color: #212ea0;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 0px 0 20px;
+}
+
+.title h2 {
+  font-size: 32px;
+  color: #000F38;
+  margin-top: 5PX;
+  text-transform: none;
+>>>>>>> 19a0cc8a0e1e05d5cacd38408e7a96772c676422
 }
