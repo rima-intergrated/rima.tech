@@ -2,8 +2,8 @@ import React, { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import './OurBusinessPage.css'
 import softwareDev from '../../assets/software_development.jpg'
-import programmers from '../../assets/programmers.png'
-import infrastructure from '../../assets/infrastructure_services.png'
+import programmers from '../../assets/programmers.jpg'
+import infrastructure from '../../assets/infrastructure_services.jpg'
 
 function OurBusinessPage() {
   const location = useLocation();

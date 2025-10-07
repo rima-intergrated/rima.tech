@@ -86,13 +86,13 @@ function AboutPage() {
             <h3>Trusted by Leading Organizations</h3>
             <div className="logos-grid">
               <div className="logo-item">
-                <img src="../../assets/programmers.png" alt="Client Logo 1" />
+                <img src="../../assets/programmers.jpg" alt="Client Logo 1" />
               </div>
               <div className="logo-item">
-                <img src="../../assets/infrastructure_services.png" alt="Client Logo 2" />
+                <img src="../../assets/infrastructure_services.jpg" alt="Client Logo 2" />
               </div>
               <div className="logo-item">
-                <img src="../../assets/technical_services.png" alt="Client Logo 3" />
+                <img src="../../assets/technical_services.jpg" alt="Client Logo 3" />
               </div>
               <div className="logo-item">
                 <img src="../../assets/software_development.jpg" alt="Client Logo 4" />
@@ -101,7 +101,7 @@ function AboutPage() {
                 <img src="../../assets/datacentre.jpg" alt="Client Logo 5" />
               </div>
               <div className="logo-item">
-                <img src="../../assets/programmers.png" alt="Client Logo 6" />
+                <img src="../../assets/programmers.jpg" alt="Client Logo 6" />
               </div>
             </div>
           </div>

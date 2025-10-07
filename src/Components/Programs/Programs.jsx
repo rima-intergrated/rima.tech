@@ -5,8 +5,8 @@ import program_3 from '../../assets/programs_3.jpg'
 import program_4 from '../../assets/programs_4.jpg'
 import program_5 from '../../assets/programs_5.jpg'
 import software_development from '../../assets/software_development.jpg'
-import infrastructure_services from '../../assets/infrastructure_services.png'
-import technical_services from '../../assets/technical_services.png'
+import infrastructure_services from '../../assets/infrastructure_services.jpg'
+import technical_services from '../../assets/technical_services.jpg'
 
 const Programs = () => {
   const navigate = useNavigate();

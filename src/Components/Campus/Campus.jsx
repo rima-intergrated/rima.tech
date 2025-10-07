@@ -2,10 +2,10 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import './Campus.css'
 import gallery_1 from '../../assets/gallery_1.jpg'
-import technical_services from '../../assets/technical_services.png'
+import technical_services from '../../assets/technical_services.jpg'
 import datacentre from '../../assets/datacentre.jpg'
-import programmers from '../../assets/programmers.png'
-import infrastructure_services from '../../assets/infrastructure_services.png'
+import programmers from '../../assets/programmers.jpg'
+import infrastructure_services from '../../assets/infrastructure_services.jpg'
 import white_arrow from '../../assets/white_arrow.png'
 
 function Campus() {
