@@ -1,0 +1,471 @@
+.business-page-hero {
+  width: 100%;
+  height: 75vh; 
+  margin-bottom: 10vh;
+  background: linear-gradient(rgba(8,0,58,0.7), rgba(8,0,58,0.7)), url('../../assets/datacentre.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Prevent horizontal overflow */
+body {
+  overflow-x: hidden;
+}
+
+.business-page-text h2 {
+  font-size: 60px;
+  font-weight: 100;
+  margin-bottom: 20px;
+}
+
+.business-page-text p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.business-content {
+  padding: 0;
+}
+
+.business-intro {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.business-intro h2 {
+  font-size: 36px;
+  color: #000F38;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.business-intro p {
+  font-size: 18px;
+  color: #676767;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.business-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0;
+  gap: 60px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  min-height: 75vh;
+  padding: 60px 40px;
+  box-sizing: border-box;
+}
+
+.business-section.reverse {
+  background: linear-gradient(135deg, #212ea0 0%, #00d082 100%);
+  border-radius: 0;
+  color: #fff;
+  margin: 0;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  max-width: none;
+  padding: 60px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.business-section.reverse::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.05) 75%);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.business-section.reverse .business-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 40px;
+  box-sizing: border-box;
+  flex-direction: row; /* Text left, image right */
+  position: relative;
+  z-index: 2;
+}
+
+.business-section.reverse .business-text h3 {
+  color: #fff;
+}
+
+.business-section.reverse .business-text p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.business-section.reverse .business-text ul li {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.business-section.reverse .business-text ul li::before {
+  color: #00d082;
+}
+
+/* Removed conflicting flex-direction rule */
+
+.business-text {
+  flex: 1;
+}
+
+.business-text h3 {
+  font-size: 32px;
+  color: #000F38;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.business-text p {
+  font-size: 16px;
+  color: #676767;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.business-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.business-text ul li {
+  font-size: 15px;
+  color: #676767;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.business-text ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #00d082;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.business-image {
+  flex: 1.2;
+  max-width: 600px;
+  position: relative;
+}
+
+.business-image img {
+  width: 100%;
+  /* Fallback for older browsers */
+  height: 500px;
+  /* Modern browsers with aspect-ratio support */
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 0px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+/* When aspect-ratio is supported, remove fixed height */
+@supports (aspect-ratio: 1) {
+  .business-image img {
+    height: auto;
+  }
+}
+
+/* Fade-in and scale animation when in view */
+.business-image img.in-view {
+  opacity: 1;
+  transform: scale(1);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Subtle glow effect on focus/interaction */
+.business-section:hover .business-image img {
+  box-shadow: 0 25px 50px rgba(33, 46, 160, 0.2), 0 0 30px rgba(0, 208, 130, 0.1);
+}
+
+.business-cta {
+  text-align: center;
+  background: linear-gradient(135deg, #f8f9ff, #e8ecff);
+  padding: 60px 40px;
+  border-radius: 0px;
+  margin: 60px auto;
+  max-width: 1200px;
+}
+
+.business-cta h3 {
+  font-size: 28px;
+  color: #000F38;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.business-cta p {
+  font-size: 16px;
+  color: #676767;
+  margin-bottom: 30px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.business-cta .btn {
+  display: inline-block;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.business-cta .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Media Queries for Our Business Page */
+
+/* Tablet and small desktop screens */
+@media (max-width: 1000px) {
+  .business-page-hero {
+    height: 60vh;
+  }
+  
+  .business-page-text h2 {
+    font-size: 48px;
+  }
+  
+  .business-page-text p {
+    font-size: 16px;
+    padding: 0 20px;
+  }
+
+  .business-content {
+    padding: 0;
+  }
+
+  .business-intro h2 {
+    font-size: 30px;
+  }
+
+  .business-section {
+    flex-direction: column;
+    gap: 40px;
+    margin-bottom: 0;
+    max-width: 100%;
+    min-height: 60vh;
+    padding: 40px 5%;
+  }
+
+  .business-section.reverse {
+    flex-direction: column;
+    margin: 0;
+    width: 100%;
+    margin-left: 0;
+    padding: 40px 0;
+    overflow-x: hidden;
+  }
+
+  .business-section.reverse .business-container {
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 5%;
+  }
+
+  .business-image {
+    max-width: 100%;
+    flex: 1;
+  }
+
+  .business-image img {
+    height: 400px;
+  }
+
+  .business-text h3 {
+    font-size: 28px;
+  }
+
+  .business-cta {
+    padding: 40px 30px;
+  }
+}
+
+/* Mobile landscape and small tablets */
+@media (max-width: 800px) {
+  .business-page-hero {
+    height: 50vh;
+    margin-bottom: 5vh;
+  }
+  
+  .business-page-text h2 {
+    font-size: 36px;
+  }
+  
+  .business-page-text p {
+    font-size: 15px;
+    padding: 0 15px;
+  }
+
+  .business-content {
+    padding: 0;
+  }
+
+  .business-intro {
+    margin-bottom: 50px;
+  }
+
+  .business-intro h2 {
+    font-size: 26px;
+  }
+
+  .business-intro p {
+    font-size: 16px;
+  }
+
+  .business-section {
+    margin-bottom: 0;
+    gap: 30px;
+    min-height: 50vh;
+    padding: 30px 5%;
+  }
+
+  .business-section.reverse {
+    padding: 30px 0;
+    width: 100%;
+    margin-left: 0;
+    overflow-x: hidden;
+  }
+
+  .business-section.reverse .business-container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 5%;
+  }
+
+  .business-text h3 {
+    font-size: 24px;
+  }
+
+  .business-text p {
+    font-size: 15px;
+  }
+
+  .business-image img {
+    height: 350px;
+    aspect-ratio: 16/10;
+  }
+
+  .business-cta {
+    padding: 35px 25px;
+  }
+
+  .business-cta h3 {
+    font-size: 24px;
+  }
+}
+
+/* Mobile portrait */
+@media (max-width: 650px) {
+  .business-page-hero {
+    height: 40vh;
+    margin-bottom: 3vh;
+  }
+  
+  .business-page-text h2 {
+    font-size: 28px;
+    padding: 0 10px;
+  }
+  
+  .business-page-text p {
+    font-size: 14px;
+    padding: 0 10px;
+    line-height: 1.4;
+  }
+
+  .business-content {
+    padding: 0;
+  }
+
+  .business-intro {
+    margin-bottom: 40px;
+  }
+
+  .business-intro h2 {
+    font-size: 22px;
+  }
+
+  .business-intro p {
+    font-size: 15px;
+  }
+
+  .business-section {
+    margin-bottom: 0;
+    gap: 25px;
+    min-height: 40vh;
+    padding: 20px 5%;
+  }
+
+  .business-section.reverse {
+    padding: 20px 0;
+    width: 100%;
+    margin-left: 0;
+    overflow-x: hidden;
+  }
+
+  .business-section.reverse .business-container {
+    flex-direction: column;
+    gap: 25px;
+    padding: 0 5%;
+  }
+
+  .business-text h3 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .business-text p {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .business-text ul {
+    text-align: left;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .business-cta {
+    padding: 30px 20px;
+  }
+
+  .business-cta h3 {
+    font-size: 20px;
+  }
+
+  .business-image img {
+    height: 300px;
+  }
+
+  .business-cta p {
+    font-size: 14px;
+  }
+}

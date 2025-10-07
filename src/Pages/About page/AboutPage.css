@@ -1,0 +1,755 @@
+.about-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  height: 75vh;  
+  margin-bottom: 10vh;
+  background: linear-gradient(rgba(8,0,58,0.7), rgba(8,0,58,0.7)), url('../../assets/ceo.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-page-text h2 {
+  font-size: 60px;
+  font-weight: 100;
+}
+
+.about-page-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.about-info-left {
+  flex-basis: 40%;
+}
+
+.about-info-left h2 {
+  font-size: 32px;
+  color: #000F38;
+  margin-bottom: 3vh;
+  text-transform: none;
+}
+
+.about-info-left p {
+  color: #676767;
+  line-height: 1.6;
+  font-size: 16px;
+  margin-bottom: 15px;
+  max-width: 500px;
+  text-align: justify;
+  text-justify: inter-word;
+  text-transform: none;
+}
+
+.about-info-right {
+  flex-basis: 50%;
+  position: relative;
+}
+
+.about-info-img {
+  width: 100%;
+  /* Fallback for older browsers */
+  height: 300px;
+  /* Modern browsers with aspect-ratio support */
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 0px;
+}
+
+/* When aspect-ratio is supported, remove fixed height */
+@supports (aspect-ratio: 1) {
+  .about-info-img {
+    height: auto;
+  }
+}
+
+.vision-mission-page {
+  width: 100%;
+  height: 75vh;
+  margin-top: 50px; 
+  background: linear-gradient(rgba(8,0,58,0.3), rgba(8,0,58,0.3)), url('../../assets/about_page_2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.vision {
+  flex-basis: 31%;
+  background-color: white;
+  color: black;
+  height: 40%;
+  width: 40%;
+  padding: 25px 40px;
+  transform: translateY(0);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  animation: slideInUp 1s ease-out 0.2s both;
+}
+
+.mission {
+  flex-basis: 31%;
+  background-color: white;
+  color: black;
+  height: 40%;
+  width: 40%;
+  padding: 25px 40px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  transform: translateY(0);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  animation: slideInUp 1s ease-out 0.4s both;
+}
+
+.values {
+  flex-basis: 31%;
+  background-color: white;
+  color: black;
+  height: 40%;
+  width: 40%;
+  padding: 25px 40px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  transform: translateY(0);
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  animation: slideInUp 1s ease-out 0.6s both;
+}
+
+.vision:hover,
+.mission:hover,
+.values:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.vision-mission-page h2 {
+  font-size: 32px;
+  color: #000F38;
+  margin-bottom: 2vh;
+  text-transform: none;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05)  ;
+}
+
+.vision-mission-page p {
+  color: #676767;
+  line-height: 1.6;
+  font-size: 16px;
+  margin-bottom: 15px;
+  max-width: 500px;
+  text-justify: inter-word;
+  text-transform: none;
+}
+
+/* Our Customers Section */
+.our-customers-section {
+  background: linear-gradient(135deg, #212ea0 0%, #00d082 100%);
+  color: #fff;
+  padding: 80px 0;
+  margin-top: 0;
+  position: relative;
+}
+
+.our-customers-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.05) 75%);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.customers-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.customers-content h2 {
+  font-size: 36px;
+  color: #fff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.customers-content > p {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.95);
+  max-width: 600px;
+  margin: 0 auto 60px;
+  line-height: 1.7;
+}
+
+.customer-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.customer-category {
+  background: #fff;
+  border-radius: 0px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  animation: cardFloat 8s ease-in-out infinite;
+}
+
+.customer-category:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.customer-category:nth-child(3) {
+  animation-delay: 4s;
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.category-image {
+  /* Fallback for older browsers */
+  height: 200px;
+  /* Modern browsers with aspect-ratio support */
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  position: relative;
+}
+
+/* When aspect-ratio is supported, remove fixed height */
+@supports (aspect-ratio: 1) {
+  .category-image {
+    height: auto;
+  }
+}
+
+.category-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: none;
+}
+
+.category-image::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(33,46,160,0.3) 100%);
+}
+
+.category-content {
+  padding: 30px 25px;
+}
+
+.category-content h3 {
+  font-size: 24px;
+  color: #000f38;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.category-content p {
+  font-size: 16px;
+  color: #676767;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.category-content ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.category-content ul li {
+  font-size: 14px;
+  color: #676767;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.category-content ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #212ea0;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Media Queries for Responsive Design */
+
+/* Tablet and small desktop screens */
+@media (max-width: 1000px) {
+  .about-page {
+    height: 60vh;
+  }
+  
+  .about-page-text h2 {
+    font-size: 48px;
+  }
+  
+  .about-page-info {
+    flex-direction: column;
+    padding: 15px;
+    gap: 20px;
+  }
+  
+  .about-info-left,
+  .about-info-right {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+  
+  .about-info-left h2 {
+    font-size: 28px;
+    margin-bottom: 2vh;
+  }
+  
+  .about-info-left p {
+    max-width: 100%;
+    font-size: 15px;
+    text-align: justify;
+    text-justify: inter-word;
+    text-transform: none;
+  }
+  
+  .vision-mission-page {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    gap: 20px;
+    background-attachment: scroll;
+  }
+  
+  .vision,
+  .mission,
+  .values {
+    flex-basis: 100%;
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  .vision h2,
+  .mission h2,
+  .values h2 {
+    font-size: 28px;
+    margin-bottom: 1.5vh;
+  }
+  
+  .our-customers-section {
+    padding: 60px 0;
+  }
+  
+  .customers-content h2 {
+    font-size: 30px;
+  }
+  
+  .customers-content > p {
+    font-size: 16px;
+    margin-bottom: 40px;
+    padding: 0 20px;
+  }
+  
+  .customer-categories {
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+  
+  .customer-category {
+    padding: 30px 25px;
+  }
+  
+  .customer-category h3 {
+    font-size: 22px;
+  }
+  
+  .logo-item img {
+    max-width: 80px;
+    max-height: 50px;
+  }
+}
+
+/* Mobile landscape and small tablets */
+@media (max-width: 800px) {
+  .about-page {
+    height: 50vh;
+    margin-bottom: 5vh;
+  }
+  
+  .about-page-text h2 {
+    font-size: 36px;
+  }
+  
+  .about-page-info {
+    padding: 10px;
+  }
+  
+  .about-info-left h2 {
+    font-size: 24px;
+    margin-bottom: 1.5vh;
+  }
+  
+  .about-info-left p {
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+    text-justify: inter-word;
+    text-transform: none;
+  }
+  
+  .vision-mission-page {
+    margin-top: 20px;
+    margin-bottom: 5vh;
+    padding: 15px;
+    background-attachment: scroll;
+  }
+  
+  .vision,
+  .mission,
+  .values {
+    padding: 20px 25px;
+  }
+
+  .vision h2,
+  .mission h2,
+  .values h2 {
+    font-size: 24px;
+    margin-bottom: 1.5vh;
+  }
+  
+  .vision-mission-page h2 {
+    font-size: 24px;
+    margin-bottom: 1.5vh;
+  }
+  
+  .vision-mission-page p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  
+  .our-customers-section {
+    padding: 50px 0;
+  }
+  
+  .customers-content h2 {
+    font-size: 26px;
+  }
+  
+  .customers-content > p {
+    font-size: 15px;
+    margin-bottom: 30px;
+    padding: 0 15px;
+  }
+  
+  .customer-categories {
+    gap: 25px;
+    margin-bottom: 50px;
+    grid-template-columns: 1fr;
+  }
+
+  .customer-category {
+    margin-bottom: 25px;
+  }
+
+  .category-image {
+    height: 180px;
+    aspect-ratio: 16/9;
+  }
+
+  /* Adjust about info image for mobile */
+  .about-info-img {
+    aspect-ratio: 16/10;
+  }  .category-content {
+    padding: 25px 20px;
+  }
+  
+  .category-content h3 {
+    font-size: 20px;
+  }
+}
+
+/* Mobile portrait */
+@media (max-width: 650px) {
+  .about-page {
+    height: 40vh;
+    margin-bottom: 3vh;
+  }
+  
+  .about-page-text h2 {
+    font-size: 28px;
+    text-align: center;
+    padding: 0 10px;
+  }
+  
+  .about-page-info {
+    padding: 8px;
+  }
+  
+  .about-info-left h2 {
+    font-size: 20px;
+    margin-bottom: 1vh;
+    text-align: center;
+  }
+  
+  .about-info-left p {
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: left;
+    margin-bottom: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    text-transform: none;
+  }
+  
+  .vision-mission-page {
+    margin-top: 15px;
+    margin-bottom: 3vh;
+    padding: 10px;
+    background-attachment: scroll;
+  }
+  
+  .vision,
+  .mission,
+  .values {
+    padding: 15px 20px;
+    margin-bottom: 10px;
+  }
+
+  .vision h2,
+  .mission h2,
+  .values h2 {
+    font-size: 20px;
+    margin-bottom: 1.5vh;
+  }
+  
+  .vision-mission-page h2 {
+    font-size: 20px;
+    margin-bottom: 1vh;
+    text-align: left;
+  }
+  
+  .vision-mission-page p {
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: left;
+  }
+  
+  .our-customers-section {
+    padding: 40px 0;
+  }
+  
+  .customers-content h2 {
+    font-size: 22px;
+    padding: 0 10px;
+  }
+  
+  .customers-content > p {
+    font-size: 14px;
+    margin-bottom: 25px;
+    padding: 0 10px;
+    line-height: 1.4;
+  }
+  
+  .customer-categories {
+    gap: 20px;
+    grid-template-columns: 1fr;
+  }
+  
+  .customer-category {
+    margin-bottom: 20px;
+  }
+  
+  .category-image {
+    height: 160px;
+  }
+  
+  .category-content {
+    padding: 20px 15px;
+  }
+  
+  .category-content h3 {
+    font-size: 18px;
+  }
+  
+  .category-content p {
+    font-size: 14px;
+  }
+  
+  .category-content ul li {
+    font-size: 13px;
+  }
+}
+
+/* Client Logos Section - White Background */
+.client-logos-section {
+  background: #ffffff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.client-logos-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.client-logos-content h3 {
+  font-size: 36px;
+  color: #000F38;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+.client-logos-section .logos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 40px;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.client-logos-section .logo-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background: #f8f9fa;
+  border-radius: 0px;
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.client-logos-section .logo-item:hover {
+  background: #ffffff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border-color: #00d082;
+}
+
+.client-logos-section .logo-item img {
+  max-width: 120px;
+  max-height: 80px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+/* Responsive Design for Client Logos Section */
+@media (max-width: 1000px) {
+  .client-logos-section {
+    padding: 60px 0;
+  }
+  
+  .client-logos-content h3 {
+    font-size: 30px;
+    margin-bottom: 40px;
+  }
+  
+  .client-logos-section .logos-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+  }
+  
+  .client-logos-section .logo-item {
+    padding: 25px 15px;
+  }
+  
+  .client-logos-section .logo-item img {
+    max-width: 100px;
+    max-height: 70px;
+  }
+}
+
+@media (max-width: 800px) {
+  .client-logos-section {
+    padding: 50px 0;
+  }
+  
+  .client-logos-content h3 {
+    font-size: 26px;
+    margin-bottom: 35px;
+  }
+  
+  .client-logos-section .logos-grid {
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 25px;
+  }
+  
+  .client-logos-section .logo-item {
+    padding: 20px 12px;
+  }
+  
+  .client-logos-section .logo-item img {
+    max-width: 80px;
+    max-height: 60px;
+  }
+}
+
+@media (max-width: 650px) {
+  .client-logos-section {
+    padding: 40px 0;
+  }
+  
+  .client-logos-content {
+    padding: 0 15px;
+  }
+  
+  .client-logos-content h3 {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+  
+  .client-logos-section .logos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .client-logos-section .logo-item {
+    padding: 15px 10px;
+  }
+  
+  .client-logos-section .logo-item img {
+    max-width: 70px;
+    max-height: 50px;
+  }
+}
