@@ -1,0 +1,200 @@
+/* Modal styles for team member details */
+.team-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(33,46,160,0.18);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s;
+}
+
+.team-modal {
+  background: #fff;
+  border-radius: 0px;
+  box-shadow: 0 8px 32px rgba(33,46,160,0.18);
+  padding: 32px 28px;
+  max-width: 420px;
+  width: 90vw;
+  text-align: center;
+  position: relative;
+  animation: scaleIn 0.3s;
+}
+.team-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #212ea0;
+  cursor: pointer;
+  font-weight: 700;
+}
+.team-modal-photo {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(33,46,160,0.10);
+}
+.team-modal-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #000F38;
+}
+.team-modal-role {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #212ea0;
+  margin-bottom: 14px;
+}
+.team-modal-bio {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { transform: scale(0.85); }
+  to { transform: scale(1); }
+}
+.team-section {
+  padding: 60px 0;
+  text-align: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.team-title {
+  font-size: 2.2rem;
+  color: #000F38;
+  margin-bottom: 32px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  justify-items: center;
+  align-items: stretch;
+}
+.team-card {
+  background: linear-gradient(135deg, #f5f5f5 60%, #e0e7ff 100%);
+  border-radius: 0px;
+  box-shadow: 0 8px 32px rgba(33,46,160,0.10);
+  width: 320px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  transition: box-shadow 0.3s, transform 0.3s;
+  overflow: hidden;
+  padding: 0;
+}
+/* .team-card:hover {
+  box-shadow: 0 16px 40px rgba(33,46,160,0.18);
+  transform: translateY(-6px) scale(1.03);
+} */
+/* Square photo card with overlay */
+.team-photo-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 0px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(33,46,160,0.10);
+}
+.team-photo-square {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0px;
+  display: block;
+  transition: transform 0.3s;
+}
+.team-photo-wrapper:hover .team-photo-square {
+  transform: scale(1.07);
+  filter: brightness(0.7);
+}
+.team-photo-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30%;
+  background: #fff;
+  color: #000F38;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+  border-radius: 0px;
+  padding: 0 12px;
+}
+.team-photo-wrapper:hover .team-photo-overlay {
+  opacity: 1;
+}
+.team-overlay-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.team-overlay-role {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: gray;
+  text-align: center;
+}
+
+.team-role {
+  color: #212ea0;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+.team-bio {
+  color: #444;
+  font-size: 0.98rem;
+  margin-bottom: 16px;
+  min-height: 48px;
+}
+.team-social {
+  display: flex;
+  gap: 16px;
+}
+.team-social a {
+  color: #00d082;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.team-social a:hover {
+  color: #212ea0;
+}
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 18px;
+  }
+  .team-card {
+    width: 90vw;
+    max-width: 340px;
+    padding: 24px 10px;
+  }
+}

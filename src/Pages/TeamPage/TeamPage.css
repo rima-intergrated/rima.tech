@@ -1,0 +1,103 @@
+/* Fade transition for tab content */
+.fade-enter {
+  opacity: 0;
+  transform: scale(0.98);
+}
+.fade-enter-active {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 350ms, transform 350ms;
+}
+.fade-exit {
+  opacity: 1;
+  transform: scale(1);
+}
+.fade-exit-active {
+  opacity: 0;
+  transform: scale(0.98);
+  transition: opacity 350ms, transform 350ms;
+}
+.team-page-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f5f5 60%, #e0e7ff 100%);
+}
+
+.team-hero {
+  width: 100%;
+  height: 75vh;
+  min-height: 340px;
+  margin-bottom: 10vh;
+  background: linear-gradient(rgba(8,0,58,0.7), rgba(8,0,58,0.7)), url('../../assets/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(33,46,160,0.10);
+  overflow: hidden;
+  text-align: center;
+  width: 100%;
+}
+.team-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('/src/assets/hero.jpg') center center/cover no-repeat;
+  opacity: 0.18;
+  z-index: 1;
+}
+.team-hero-title,
+.team-hero-desc {
+  position: relative;
+  z-index: 2;
+}
+.team-hero-title {
+  font-size: 60px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 100;
+  margin-bottom: 0px;
+  padding: 12px 32px;
+}
+.team-hero-desc {
+  font-size: 1.25rem;
+  font-weight: 400;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #e0e7ff;
+  border-radius: 10px;
+  padding: 10px 24px;
+}
+
+.team-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 40px 0 24px 0;
+  border-radius: 18px;
+  padding: 18px 0;
+}
+.team-tab-btn {
+  color: #212ea0;
+  font-size: 1.12rem;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  padding: 16px 44px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.team-tab-btn.active {
+  background: #e0e7ff;
+  color: #212ea0;
+  border: none;
+}
+.team-tab-btn:hover {
+  background: #e0e7ff;
+  color: #212ea0;
+  border: none;
+}

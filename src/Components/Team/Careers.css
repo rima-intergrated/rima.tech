@@ -1,0 +1,93 @@
+.careers-section {
+  margin: 48px auto 0 auto;
+  max-width: 1200px;
+  border-radius: 0px;
+  padding: 40px 32px;
+  text-align: center;
+}
+.careers-title {
+  font-size: 2rem;
+  color: #000F38;
+  margin-bottom: 18px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+}
+.careers-intro {
+  color: #444;
+  font-size: 1.08rem;
+  margin-bottom: 32px;
+}
+.vacancies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  text-align: start;
+  justify-content: center;
+}
+.vacancy-card {
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(33,46,160,0.10);
+  padding: 24px 20px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+.vacancy-title {
+  font-size: 1.25rem;
+  color: #212ea0;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.vacancy-location {
+  color: #00d082;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+.vacancy-desc {
+  color: #444;
+  font-size: 0.98rem;
+  margin-bottom: 18px;
+}
+.vacancy-reqs {
+  margin: 0 0 18px 0;
+  padding-left: 18px;
+  font-size: 0.97rem;
+  color: #212ea0;
+}
+.vacancy-readmore {
+  background: none;
+  color: #212ea0;
+  border: 2px solid #e0e7ff;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  padding: 8px 18px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+.vacancy-readmore:hover {
+  background: #e0e7ff;
+  color: #212ea0;
+  border: 2px solid #212ea0;
+}
+.vacancy-req {
+  margin-bottom: 6px;
+  list-style: disc inside;
+}
+.vacancy-apply {
+  color: #fff;
+  background: #212ea0;
+  padding: 8px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.vacancy-apply:hover {
+  background: #00d082;
+}

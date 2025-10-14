@@ -7,6 +7,7 @@ import AboutPage from './Pages/About page/AboutPage'
 import ContactPage from './Pages/ContactPage/ContactPage'
 import OurBusinessPage from './Pages/OurBusinessPage/OurBusinessPage'
 import NewsPage from './Pages/News page/NewsPage'
+import TeamPage from './Pages/TeamPage/TeamPage'
 
 const App = () => {
   return (
@@ -19,6 +20,7 @@ const App = () => {
           <Route path="/business" element={<OurBusinessPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/news" element={<NewsPage />} />
+          <Route path="/team" element={<TeamPage />} />
         </Routes>
         <Footer/>
       </div>
